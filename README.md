@@ -38,7 +38,7 @@
 **` Software Developer / Power Developer / Automation Specialist `**
 
 ## &nbsp;**`About Me`**
-Hi, welcome to my profile. I'm a Software Developer with ambition for automation and AI Agent development. You can find more about me, my stack, my passions & projects below. Enjoy!
+AI Automation Specialist and Conversational AI Developer focused on AI agent design, enterprise automation, and intelligent workflow integration. I build and deploy production-grade AI agents using Cognigy.AI and LLM-based architectures , and connect them to the systems businesses actually run on — HubSpot, Microsoft Power Platform, SharePoint, SQL, and REST APIs. My automation toolkit spans n8n, Make.com, Power Automate, and HubSpot workflows, plus agentic tooling with MCP and RPA with Python Robot Framework. Experienced working directly with enterprise clients translating complex requirements into scalable, measurable automation.
 
 ## &nbsp;**`Tech Stack`**
 ### **`Languages & Scripts`**
