@@ -100,7 +100,7 @@
     
 
     <text class="description" x="25" y="-5">
-      <tspan dy="1.2em" x="25">MCP server for Cognigy.AI - 132 tools that let Claude,</tspan><tspan dy="1.2em" x="25">Cursor &#38; other AI assistants build, configure, test</tspan><tspan dy="1.2em" x="25">&#38; operate conversational AI agents via the Model...</tspan>
+      <tspan dy="1.2em" x="25">MCP server for Cognigy.AI - 150+ tools that let Claude,</tspan><tspan dy="1.2em" x="25">Cursor &#38; other AI assistants build, configure, test</tspan><tspan dy="1.2em" x="25">&#38; operate conversational AI agents</tspan>
     </text>
 
     <g transform="translate(30, 75)">
