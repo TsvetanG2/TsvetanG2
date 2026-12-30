@@ -38,7 +38,7 @@
 **` Software Developer / Power Developer / Automation Specialist `**
 
 ## &nbsp;**`About Me`**
-AI Automation Specialist and Conversational AI Developer focused on AI agent design, enterprise automation, and intelligent workflow integration. I build and deploy production-grade AI agents using Cognigy.AI and LLM-based architectures , and connect them to the systems businesses actually run on — HubSpot, Microsoft Power Platform, SharePoint, SQL, and REST APIs. My automation toolkit spans n8n, Make.com, Power Automate, and HubSpot workflows, plus agentic tooling with MCP and RPA with Python Robot Framework. Experienced working directly with enterprise clients translating complex requirements into scalable, measurable automation.
+Hi, I'm Tsvetan, an AI Automation Specialist and Conversational AI Developer. I focus on AI agent design, enterprise automation and intelligent workflow integration. I build and deploy production-grade agents with Cognigy.AI and LLM-based architectures, along with cloud solutions on the systems businesses actually run on: HubSpot, Microsoft Power Platform, SharePoint, SQL and REST APIs. You can find more of what i do on side here. Enjoy!
 
 ## &nbsp;**`Tech Stack`**
 ### **`Languages & Scripts`**
